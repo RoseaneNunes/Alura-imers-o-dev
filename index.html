@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>EA Eletronic Arts</title>
+  </head>
+  <body>
+    <header>
+      <img
+        src="https://media.contentapi.ea.com/content/dam/eacom/common/medallion-violet.png"
+        alt="Logo EA"
+        class="header-logo"
+      />
+      <div class="search-container">
+        <input type="text" id="caixa-busca" placeholder="Digite um jogo da EA"  />
+        <button id="botao-busca">buscar</button>
+      </div>
+    </header>
+        <main>
+
+      <section id="detalhes-container">
+        <div class="detalhes-conteudo">
+          <img id="detalhes-imagem" src="" alt="Imagem do Jogo" />
+          <div id="detalhes-texto">
+            <h2 id="detalhes-titulo"></h2>
+            <p id="detalhes-descricao"></p>
+            <a id="detalhes-link" href="" target="_blank">Loja</a>
+            <button class="detalhes-ButtonProx" onclick="proximoJogo()"> < </button>
+            <button class="detalhes-ButtonAnt" onclick="anteriorJogo()">></button>
+            <div  id="btnProximo"></div>
+            <div  id="btnAnterior"></div>
+          </div>
+        </div>
+      </section>
+       <section class="card-Container">
+      </section>
+    </main>
+    <footer class="footer">
+      <ul class="footer-links">
+
+
+    <footer class="footer">
+      <ul class="footer-links">
+        <li>
+          <a href="https://github.com/RoseaneNunes">GitHub</a>
+        </li>
+        <li>
+          <a
+            href="https://www.linkedin.com/in/roseane-nunes-dos-anjos-5923142ba"
+            >Linkedin</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://www.alura.com.br/promocao/awin_10EstudeAlurax?utm_source=awin&utm_medium=site&utm_term=1042425&utm_id=gx-br-awin-alura-ssd&aw_affid=1042425&awc=23465_1763487599_c397ddc0dfd4afabe3036dacb92411e9"
+            >Alura</a
+          >
+        </li>
+      </ul>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

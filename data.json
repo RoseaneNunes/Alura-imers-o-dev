@@ -1,0 +1,430 @@
+[
+  {
+    "nome": "The Sims 4",
+    "data_criacao": 2014,
+    "descricao": "The Sims 4 é um jogo eletrônico de simulação social de 2014 desenvolvido pela Maxis e publicado pela Electronic Arts. É o quarto título principal da série The Sims e é a sequência de The Sims 3 (2009). The Sims 4 se concentra em suas ferramentas aprimoradas de criação de personagens e construção de casas, bem como em uma simulação mais profunda no jogo com os novos sistemas de emoção e personalidade para os Sims. ",
+    "link": "https://store.steampowered.com/app/1222670/The_Sims_4/",
+    "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202111/3019/oXPtJkwSeNlYon2MqTX9K4sQ.png",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 0
+  },
+  {
+    "nome": "The Sims 3",
+    "data_criacao": 2009,
+    "descricao": "The Sims 3 é um jogo eletrônico de simulação de vida de 2009 desenvolvido pelo estúdio Redwood Shores da Maxis e publicado pela Electronic Arts. Parte da série The Sims, é a sequência de The Sims2. Foi lançado em 2 de junho de 2009, para Mac OS X, Microsoft Windows e versões para smartphones.",
+    "link": "https://store.steampowered.com/app/47890/The_Sims_3",
+    "imagem": "https://m.media-amazon.com/images/I/91yZdyIsypL._AC_UF894,1000_QL80_.jpg",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 1
+  },
+  {
+    "nome": "The Sims 2",
+   "data_criacao": 2004,
+    "descricao": "The Sims 2 é um jogo eletrônico de simulação de vida desenvolvido pela Maxis e publicado pela Electronic Arts. É o segundo título da série The Sims e a sequência de The Sims. O jogo foi lançado para Microsoft Windows em 14 de setembro de 2004, e uma portabilidade para MacOS foi lançada em 17 de junho de 2005",
+    "link": "https://store.steampowered.com/app/3314070/The_Sims_2_Coleo_Legacy",
+    "imagem": "https://i.redd.it/sims-4-box-art-recreated-in-sims-2-v0-v5fth8b4hy491.jpg?width=680&format=pjpg&auto=webp&s=e325258e3856d5e38eb7acc5df37f395e95bb4fa",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 2
+  },
+  {
+    "nome": "The Sims",
+    "data_criacao": 2000,
+    "descricao": "The Sims é o primeiro jogo desta linha. Lançado em 4 de Fevereiro de 2000, o jogo permite ao jogador criar pessoas virtuais chamadas 'Sims' e administrar suas necessidades, humores e desejos.",
+    "link": "https://www.ea.com/pt-br/games/the-sims/the-sims-25th-anniv-edition",
+    "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha7nNQrQyzEE8siZhEOUpcoobGG-cO1-Dt3v8_h6N8MOWPkujE7jvZv09HBlt3MUVT25UXDR8M8_bbAmrtgGibxjdbph9BFoelj8rqbLR926z1Z9vh5uUESJh3FwNTQAS2z348PRxrvO4ubyMa_XEITGNvx1op_2AKG4HbSo14BoPnPilGvQnlGYjcBTON/s1500/JOGOS%20P%C3%B4ster.png",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 3
+  },
+  {
+    "nome": "The Sims Medieval",
+   "data_criacao": 2011,
+    "descricao": "The Sims Medieval é um jogo da série The Sims lançado em 2011. Ambientado em tempos medievais, ele permite ao jogador construir um reino através de uma jogabilidade baseada em missões. ",
+    "link": "https://www.ea.com/pt-br/games/the-sims/the-sims-medieval",
+    "imagem": "https://m.media-amazon.com/images/I/81l0Ek8x+AL._AC_UF1000,1000_QL80_.jpg",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 4
+  },
+  {
+    "nome": "The Sims Histórias de Náufragos",
+    "data_criacao": 2008,
+    "descricao": "The Sims Histórias de Náufragos é o terceiro e último jogo da linha The Sims Histórias. O jogo apresenta uma jogabilidade semelhante a The Sims 2: Náufragos, mas é otimizado para laptops e possui um modo de história e um modo de jogo livre. ",
+    "link": "https://www.amazon.com/Sims-Castaway-Stories-PC/dp/B000WQWQ36",
+    "imagem": "https://cdn.awsli.com.br/600x450/1385/1385452/produto/332860887/61wotipxeel-_ac_uf1000-1000_ql80_-pfp2zxu5gu.jpg",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 5
+  },
+  {
+    "nome": "SimCity",
+    "data_criacao": 2013,
+    "descricao": "SimCity é um jogo de construção de cidades e simulação urbana. Os jogadores podem criar uma cidade do zero, gerenciando elementos como zoneamento, impostos, serviços públicos e transporte. ",
+    "link": "https://store.steampowered.com/app/24780/SimCity/",
+    "imagem": "https://m.media-amazon.com/images/I/81a8KaF8PgL.png",
+    "tags": [
+      "Simulação"
+    ],
+    "id": 6
+  },
+  {
+    "nome": "EA Sports FC 24",
+    "descricao": "O mais recente simulador de futebol da EA, marcando uma nova era após a franquia FIFA.",
+    "data_criacao": "2023",
+    "link": "https://www.ea.com/pt-br/games/ea-sports-fc/fc-24",
+    "tags": [
+      "Esporte",
+      "Futebol",
+      "Simulação",
+      "Competitivo"
+    ],
+    "id": 7,
+    "imagem": "https://preview.redd.it/easportsfc-24-official-cover-v0-8d71oqtiurbb1.png?auto=webp&s=d9afa3e4b74ba75768172effbba6786a6d67bd07"
+  },
+  {
+    "nome": "Battlefield 2042",
+    "descricao": "Um jogo de tiro em primeira pessoa focado em batalhas multiplayer massivas e caóticas em um futuro próximo.",
+    "data_criacao": "2021",
+    "link": "https://www.ea.com/pt-br/games/battlefield/battlefield-2042",
+    "tags": [
+      "FPS",
+      "Guerra",
+      "Multijogador",
+      "Tiro"
+    ],
+    "id": 8,
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/1/1f/Battlefield_2042_capa.jpg"
+  },
+  {
+    "nome": "Apex Legends",
+    "descricao": "Um popular battle royale gratuito ambientado no universo Titanfall, focado em esquadrões de Lendas com habilidades únicas.",
+    "data_criacao": "2019",
+    "link": "https://www.ea.com/pt-br/games/apex-legends",
+    "tags": [
+      "Battle Royale",
+      "FPS",
+      "Multijogador",
+      "Competitivo"
+    ],
+    "id": 9,
+    "imagem": "https://cdn1.epicgames.com/spt-assets/5dcd88f4e2094a698ebffa43438edc33/apex-legends-1mf51.jpg"
+  },
+  {
+    "nome": "Star Wars Jedi: Survivor",
+    "descricao": "Sequência direta de Fallen Order, acompanhando Cal Kestis em sua jornada como um dos últimos Jedi da galáxia.",
+    "data_criacao": "2023",
+    "link": "https://www.ea.com/pt-br/games/starwars/jedi-survivor",
+    "tags": [
+      "Ação",
+      "Aventura",
+      "RPG",
+      "Star Wars"
+    ],
+    "id": 10,
+    "imagem": "https://preview.redd.it/star-wars-jedi-survivor-will-be-a-masterpiece-most-v0-vn586yya37va1.jpg?width=1080&crop=smart&auto=webp&s=357c3fa5aac1a04c8458456aa9585f95c2ed5a9f"
+  },
+  {
+    "nome": "Need for Speed Unbound",
+    "descricao": "Corrida arcade de rua com estilo artístico único, gráficos de grafite e perseguições policiais intensas.",
+    "data_criacao": "2022",
+    "link": "https://www.ea.com/pt-br/games/need-for-speed/need-for-speed-unbound",
+    "tags": [
+      "Corrida",
+      "Arcade",
+      "Mundo Aberto",
+      "Tuning"
+    ],
+    "id": 11,
+    "imagem": "https://cdn1.epicgames.com/offer/9acb0d22292b48acaeb0eb38b391df93/EGS_NeedforSpeedUnbound_CriterionGames_S2_1200x1600-9633e095cbd48726c6025f64d3114bb8"
+  },
+  {
+    "nome": "Mass Effect Legendary Edition",
+    "descricao": "Remasterização da trilogia épica de ficção científica e RPG de ação, acompanhando o Comandante Shepard.",
+    "data_criacao": "2021",
+    "link": "https://www.ea.com/pt-br/games/mass-effect/mass-effect-legendary-edition",
+    "tags": [
+      "RPG",
+      "Ficção Científica",
+      "Ação",
+      "Escolhas"
+    ],
+    "id": 12,
+    "imagem": "https://preview.redd.it/didnt-know-you-can-make-a-cover-art-from-the-website-or-v0-uwpmb1vrhf7e1.jpg?width=640&crop=smart&auto=webp&s=eaccee77ad0ee68af12f9396286b3cf73f62d703"
+  },
+  {
+    "nome": "Dragon Age: Inquisition",
+    "descricao": "RPG de fantasia épica onde o jogador lidera a Inquisição para salvar o mundo de Thedas de uma invasão demoníaca.",
+    "data_criacao": "2014",
+    "link": "https://www.ea.com/pt-br/games/dragon-age/inquisition",
+    "tags": [
+      "RPG",
+      "Fantasia",
+      "Mundo Aberto",
+      "Tático"
+    ],
+    "id": 13,
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/5/58/Dragon_Age_Inquisition_capa.png"
+  },
+  {
+    "nome": "Titanfall 2",
+    "descricao": "FPS aclamado pela crítica, combinando ação rápida de pilotos com combates estratégicos em mechs gigantes.",
+    "data_criacao": "2016",
+    "link": "https://www.ea.com/pt-br/games/titanfall/titanfall-2",
+    "tags": [
+      "FPS",
+      "Mecha",
+      "Tiro",
+      "Ficção Científica"
+    ],
+    "id": 14,
+    "imagem": "https://m.media-amazon.com/images/I/81hNR8eJZOL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "nome": "Dead Space Remake",
+    "descricao": "Uma recriação assustadora do clássico de terror e sobrevivência em terceira pessoa a bordo da USG Ishimura.",
+    "data_criacao": "2023",
+    "link": "https://www.ea.com/pt-br/games/dead-space/dead-space",
+    "tags": [
+      "Survival Horror",
+      "Terceira Pessoa",
+      "Ficção Científica",
+      "Ação"
+    ],
+    "id": 15,
+    "imagem": "https://uploads.jovemnerd.com.br/wp-content/uploads/2022/10/dead_space_poster__g10b7k0t-760x950.jpg"
+  },
+  {
+    "nome": "Madden NFL 24",
+    "descricao": "O principal simulador de futebol americano, com realismo e modos de jogo focados na liga NFL.",
+    "data_criacao": "2023",
+    "link": "https://www.ea.com/pt-br/games/madden-nfl/madden-nfl-24",
+    "tags": [
+      "Esporte",
+      "Futebol Americano",
+      "Simulação",
+      "NFL"
+    ],
+    "id": 16,
+    "imagem": "https://cdn1.epicgames.com/offer/0460f46401ae4bdcadbc931d30028015/EGS_MaddenNFL24_Tiburon_S2_1200x1600-257b71373343e3630860289a12ce93f4"
+  },
+  {
+    "nome": "NHL 24",
+    "descricao": "O jogo oficial de hóquei no gelo, trazendo a ação e intensidade da National Hockey League.",
+    "data_criacao": "2023",
+    "link": "https://www.ea.com/pt-br/games/nhl/nhl-24",
+    "tags": [
+      "Esporte",
+      "Hóquei no Gelo",
+      "Simulação",
+      "Competitivo"
+    ],
+    "id": 17,
+    "imagem": "https://preview.redd.it/cale-makar-is-the-cover-athlete-for-nhl-24-v0-u644nl1vb3ib1.jpg?width=640&crop=smart&auto=webp&s=b947ad9f647a56fd95e61db300c23a37f9e1086c"
+  },
+  {
+    "nome": "UFC 5",
+    "descricao": "Simulador de artes marciais mistas, apresentando lutadores reais da Ultimate Fighting Championship.",
+    "data_criacao": "2023",
+    "link": "https://www.ea.com/pt-br/games/ufc/ufc-5",
+    "tags": [
+      "Esporte",
+      "Luta",
+      "MMA",
+      "Simulação"
+    ],
+    "id": 18,
+    "imagem": "https://meups.com.br/wp-content/uploads/2023/09/Israel-Mobolaji-Temitayo-Odunayo-Oluwafemi-Owolabi-Adesanya-UFC.jpeg"
+  },
+  {
+    "nome": "Plants vs. Zombies: Battle for Neighborville",
+    "descricao": "Um jogo de tiro colorido e divertido baseado em classes, focado na guerra entre plantas e zumbis.",
+    "data_criacao": "2019",
+    "link": "https://www.ea.com/pt-br/games/plants-vs-zombies/battle-for-neighborville",
+    "tags": [
+      "Tiro",
+      "Estratégia",
+      "Infantil",
+      "Multijogador"
+    ],
+    "id": 19,
+    "imagem": "https://m.media-amazon.com/images/I/71Fr2iOPlFL.jpg"
+  },
+  {
+    "nome": "Burnout Paradise Remastered",
+    "descricao": "Versão atualizada do clássico jogo de corrida em mundo aberto, famoso por sua velocidade e colisões espetaculares.",
+    "data_criacao": "2018",
+    "link": "https://store.steampowered.com/app/1238380/Burnout_Paradise_Remastered/",
+    "tags": [
+      "Corrida",
+      "Arcade",
+      "Mundo Aberto",
+      "Ação"
+    ],
+    "id": 20,
+    "imagem": "https://cdn1.epicgames.com/spt-assets/3267f60098f1423d86871c58e304bd79/burnout-paradise-remastered-rhcpz.jpg"
+  },
+  {
+    "nome": "Medal of Honor: Allied Assault",
+    "descricao": "Clássico FPS ambientado na Segunda Guerra Mundial, pioneiro em narrativas cinematográficas de guerra.",
+    "data_criacao": "2002",
+    "link": "https://www.ea.com/pt-br/games/medal-of-honor",
+    "tags": [
+      "FPS",
+      "Guerra",
+      "Histórico",
+      "Tiro"
+    ],
+    "id": 21,
+    "imagem": "https://m.media-amazon.com/images/M/MV5BM2ZiYmUzZDgtYjQ1NC00ZDBlLWEwMTAtY2YwYWU3NGZiMmE1XkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+    "nome": "Battlefield V",
+    "descricao": "Foco na Segunda Guerra Mundial com grande ênfase na jogabilidade de esquadrão, fortificações e destruição.",
+    "data_criacao": "2018",
+    "link": "https://www.ea.com/pt-br/games/battlefield/battlefield-5",
+    "tags": [
+      "FPS",
+      "Guerra",
+      "Histórico",
+      "Multijogador",
+      "Tiro"
+    ],
+    "id": 22,
+    "imagem": "https://m.media-amazon.com/images/I/81Rcm3UWL1L._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "nome": "Star Wars Battlefront II (2017)",
+    "descricao": "Jogo de tiro baseado em classes, permitindo aos jogadores participar de batalhas icônicas de Star Wars através das eras.",
+    "data_criacao": "2017",
+    "link": "https://www.ea.com/pt-br/games/starwars/battlefront/star-wars-battlefront-2",
+    "tags": [
+      "Tiro",
+      "Ação",
+      "Multijogador",
+      "Star Wars"
+    ],
+    "id": 23,
+    "imagem": "https://upload.wikimedia.org/wikipedia/pt/c/c7/Star_Wars_Battlefront_2_2017_capa.png"
+  },
+  {
+    "nome": "Command & Conquer Remastered Collection",
+    "descricao": "Coleção remasterizada dos clássicos jogos de estratégia em tempo real que definiram o gênero.",
+    "data_criacao": "2020",
+    "link": "https://www.ea.com/pt-br/games/command-and-conquer/command-and-conquer-remastered-collection",
+    "tags": [
+      "Estratégia",
+      "RTS",
+      "Ficção Científica",
+      "Construção"
+    ],
+    "id": 24,
+    "imagem": "https://imgproxy.eneba.games/MUILIdQ2caccfOnziOsNJn1z1P2w5id_jXbCzub2Skk/rs:fit:350/ar:1/czM6Ly9wcm9kdWN0/cy5lbmViYS5nYW1l/cy9wcm9kdWN0cy9J/anBsR0hhUHM3NGRk/c2pLTktOc0NHLXBX/SlpoVk9tSUpYSk5i/MkUwU1NnLmpwZWc"
+  },
+  {
+    "nome": "Skate 3",
+    "descricao": "Jogo de simulação de skate em mundo aberto, focado em manobras realistas e criatividade.",
+    "data_criacao": "2010",
+    "link": "https://www.ea.com/pt-br/games/skate/skate-3",
+    "tags": [
+      "Esporte",
+      "Simulação",
+      "Arcade",
+      "Mundo Aberto"
+    ],
+    "id": 25,
+    "imagem": "https://media.contentapi.ea.com/content/dam/gin/common/packart/skate-3-ps3-packart.jpg"
+  },
+  {
+    "nome": "FIFA 23",
+    "descricao": "A última edição da aclamada série FIFA antes da transição para EA Sports FC, com tecnologia HyperMotion.",
+    "data_criacao": "2022",
+    "link": "https://www.ea.com/pt-br/games/ea-sports-fc/fc-24",
+    "tags": [
+      "Esporte",
+      "Futebol",
+      "Simulação",
+      "Competitivo"
+    ],
+    "id": 26,
+    "imagem": "https://s2-ge.glbimg.com/46DYPLEVOWA2qAjk0e1UeDQJhZs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_bc8228b6673f488aa253bbcb03c80ec5/internal_photos/bs/2022/s/0/CidrENTCCVkAkm1qfq7g/sam-kerr-gen5-sk-crop-social-1080x1080.jpg"
+  },
+  {
+    "nome": "Mass Effect 2",
+    "descricao": "Considerado um dos melhores RPGs da história, com ênfase na montagem de uma equipe para a Missão Suicida.",
+    "data_criacao": "2010",
+    "link": "https://store.steampowered.com/app/24980/Mass_Effect_2/",
+    "tags": [
+      "RPG",
+      "Ficção Científica",
+      "Ação",
+      "Narrativa"
+    ],
+    "id": 27,
+    "imagem": "https://www.gamers-shop.dk/images/game_img/me2n.jpg"
+  },
+  {
+    "nome": "Dragon Age: Origins",
+    "descricao": "O primeiro jogo da franquia, um RPG clássico focado em combates táticos e decisões morais complexas.",
+    "data_criacao": "2009",
+    "link": "https://www.ea.com/pt-br/games/dragon-age/origins",
+    "tags": [
+      "RPG",
+      "Fantasia",
+      "Tático",
+      "Escolhas"
+    ],
+    "id": 28,
+    "imagem": "https://cdn1.epicgames.com/spt-assets/c85211c3d2f64a8ea41fc470362ac665/dragon-age-origins--ultimate-edition-16rzt.jpg"
+  },
+  {
+    "nome": "Need for Speed: Most Wanted (2005)",
+    "descricao": "Um dos títulos mais icônicos da franquia, conhecido por suas perseguições policiais e lista negra de pilotos de rua.",
+    "data_criacao": "2005",
+    "link": "https://www.ea.com/pt-br/games/need-for-speed",
+    "tags": [
+      "Corrida",
+      "Arcade",
+      "Perseguição",
+      "Ação"
+    ],
+    "id": 29,
+    "imagem": "https://i.pinimg.com/474x/c9/1f/16/c91f16065ebd7bca22f822a4382f7a22.jpg"
+  },
+  {
+    "nome": "Mirror's Edge Catalyst",
+    "descricao": "Um jogo de ação e aventura em primeira pessoa focado em parkour e movimento livre em uma cidade futurista distópica.",
+    "data_criacao": "2016",
+    "link": "https://www.ea.com/pt-br/games/mirrors-edge/mirrors-edge-catalyst",
+    "tags": [
+      "Ação",
+      "Parkour",
+      "Aventura",
+      "Primeira Pessoa"
+    ],
+    "id": 30,
+    "imagem": "https://store-images.s-microsoft.com/image/apps.55613.66522486697599341.54595999-7800-48a6-8255-bf581c71e0dd.076c4cea-fe6d-488e-94a2-3b33fa4f2eb3"
+  },
+  {
+    "nome": "Anthem",
+    "descricao": "RPG de ação cooperativo onde os jogadores vestem poderosas armaduras Javelin para explorar um mundo hostil.",
+    "data_criacao": "2019",
+    "link": "https://www.ea.com/pt-br/games/anthem",
+    "tags": [
+      "RPG de Ação",
+      "Multijogador",
+      "Ficção Científica",
+      "Looter Shooter"
+    ],
+    "id": 31,
+    "imagem": "https://meups.com.br/wp-content/uploads/2019/02/ANTHEM-POSTER.jpg"
+  }
+]
